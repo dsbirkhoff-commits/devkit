@@ -1,0 +1,13 @@
+{
+  "name": "@your-github-name/devkit",
+  "version": "1.0.0",
+  "description": "A small, dependency-free toolkit of practical developer utilities.",
+  "type": "module",
+  "bin": { "devkit": "./src/cli.js" },
+  "exports": { ".": "./src/index.js" },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test", "check": "node --check src/cli.js && node --check src/index.js" },
+  "engines": { "node": ">=20" },
+  "keywords": ["developer-tools", "cli", "json", "env", "utilities"],
+  "license": "MIT"
+}
